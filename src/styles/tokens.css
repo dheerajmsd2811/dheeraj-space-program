@@ -1,0 +1,49 @@
+:root {
+  /* Core Space Agency Palette */
+  --bg-space: #05070d;
+  --bg-navy: #0a1224;
+  --bg-cosmic: #163a63;
+  --accent-orange: #fc3d21;
+  --accent-orange-hover: #ff553b;
+  --text-orbital: #f3f5f7;
+
+  /* Supporting Palette */
+  --accent-ice: #8ccbff;
+  --text-silver: #aab5c4;
+  --text-muted: #64748b;
+  --accent-cyan: #5ce1e6;
+
+  /* Surfaces & Precision Borders */
+  --surface-panel: rgba(10, 18, 36, 0.78);
+  --surface-panel-solid: #0a1224;
+  --surface-elevated: rgba(16, 29, 54, 0.85);
+  --surface-glass: rgba(10, 18, 36, 0.62);
+  --border-hairline: rgba(140, 203, 255, 0.16);
+  --border-strong: rgba(140, 203, 255, 0.34);
+  --border-orange: rgba(252, 61, 33, 0.48);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1320px;
+  --container-narrow: 920px;
+  --radius-xs: 2px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-orbital: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms;
+  --t-base: 280ms;
+  --t-slow: 600ms;
+
+  /* Shadows & Glows */
+  --shadow-panel: 0 24px 64px rgba(2, 5, 12, 0.65);
+  --glow-blue: 0 0 32px rgba(140, 203, 255, 0.18);
+  --glow-orange: 0 0 28px rgba(252, 61, 33, 0.28);
+}
